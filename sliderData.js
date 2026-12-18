@@ -16,4 +16,7 @@ export const personalSliderData = [
   { title: "[FANART]", img: "./images/COTN.png"},
   { title: "[FANART]", img: "./images/46361032-9B87-4CB6-BA42-AE5505BF22AE.jpg"},
   { title: "[FANART]", img: "./images/michael jackson color.png"},
+  { title: "[FANART]", img: "./images/2aOboR5xACECskVOQlzmOmkQpTTOFxc2J5GvO1xY.jpg"},
+  { title: "[FANART]", img: "./images/bday ahhh art.png"},
+  { title: "[FANART]", img: "./images/nazuna nanakusa.png"},
 ];
